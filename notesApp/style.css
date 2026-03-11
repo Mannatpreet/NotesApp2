@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+    outline: none;
+    color: #332D56;
+    color: #4E6688;
+    color: #71C0BB;
+    color: #E3EEB2;
+    color: black;
+}
+
+body{
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #4E6688;
+    font-size: 32px;
+    overflow-x: hidden;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+.header{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 4px solid black; */
+    /* background-color: red; */
+}
+
+.header span:nth-child(1){
+    font-size: 1em;
+    color: #E3EEB2;
+    /* background-color: yellow; */
+}
+
+.header span:nth-child(2){
+    font-size: 0.5em;
+    font-weight: lighter;
+    color: #E3EEB2;
+    /* background-color: pink; */
+}
+
+.controls{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5em;
+    /* background-color: skyblue; */
+}
+
+#addNoteBtn, .controls div input{
+    font-size: 0.6em;
+    background-color: #332D56;
+    color: white;
+    padding: 0.4em 0.8em;
+    border-radius: 10px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.controls div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls div input{
+    /* border: 4px solid black; */
+    width: 10vw;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.controls div input:focus{
+    outline: none;
+}
+
+.controls div input::placeholder{
+    color: white;
+    opacity: 0.7;
+}
+
+.controls div button{
+    padding: 0.4em;
+    font-size: 0.6em;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: 1px solid #332D56;
+    cursor: pointer;
+}
+
+.notesArea{
+    width: 100vw;
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5vw;
+    /* background-color: pink; */
+}
+
+.note{
+    width: 25vw;
+    height: 60vh;
+    background-color: #332D56;
+    border: 1px solid black;
+}
+
+.note .noteHeader{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+.note .noteHeader h3{
+    font-size: 0.7em;
+    width: 15%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #71C0BB;
+}
+
+.note .noteHeader input{
+    font-size: 0.7em;
+    padding: 0.4em 0.8em;
+    width: 85%;
+    height: 100%;
+    background-color: #332D56;
+    color: white;
+}
+
+.note .noteHeader input::placeholder{
+    color: white;
+    opacity: 0.7;
+}
+
+.main{
+    height: 77%;
+    width: 100%;
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main textarea{
+    width: 85%;
+    height: 100%;
+    font-size: 0.6em;
+    padding: 0.4em 0.8em;
+    background-color: #40386c;
+    color: white;
+    text-align: left;
+}
+
+.main textarea::placeholder{
+    color: white;
+    opacity: 0.7;
+}
+
+.main .noteControls{
+    height: 100%;
+    width: 15%;
+    background-color: #332D56;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 1.2em;
+}
+
+.main .noteControls button i{
+    font-size: 1.6em;
+    padding: 0.4em;
+    cursor: pointer;
+}
+
+.note .timeDetail{
+    height: 8%;
+    width: 100%;
+    font-size: 0.5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid black;
+    /* background-color: pink; */
+}
+
+.note .timeDetail h3{
+    color: #E3EEB2;
+}
